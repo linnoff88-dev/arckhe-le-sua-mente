@@ -1,6 +1,6 @@
 # 🧠 La IA va a leer tu mente — kit Lee tu mente
 
-[![La IA va a leer tu mente](guia/assets/banner-es.jpg)](https://inematds.github.io/le-sua-mente/guia/es/)
+[![La IA va a leer tu mente](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,21 +10,21 @@ Skydive, lanzado por OpenAI el 14/12/2026, es un modo de ChatGPT para Mac que ve
 
 ## 📖 Guía de uso
 
-Guía completa (qué ha cambiado, los 3 componentes, las medidas de seguridad y la petición para copiar y pegar): **https://inematds.github.io/le-sua-mente/guia/es/**
+Guía completa (qué ha cambiado, los 3 componentes, las medidas de seguridad y la petición para copiar y pegar): **https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/es/**
 
 Construirlo desde cero: [PLAYBOOK.md](PLAYBOOK.md)
 
 ## Petición para pegar en tu IA (Claude Code o Codex)
 
 ```text
-Lee el repositorio https://github.com/inematds/le-sua-mente (el README.es.md y la carpeta mente). Explícame con palabras sencillas qué hace el kit y qué no hace. No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que han pasado. Después ejecuta los ejemplos y enséñame la diferencia entre la forma habitual de pedir y la que permite a la IA adelantarse. Cada vez que te cuente algo que le pediría a la IA en el ordenador, ejecuta el medidor, dime en qué palabra podría empezar y reescribe la petición poniendo primero el programa y la acción. Si hay alguna acción de riesgo, pon también al principio la instrucción que la limita. Si te doy una lista de mis peticiones, úsala para ejecutar el predictor. Al final, pregúntame qué plan tengo y cuántos minutos al día dejaría activada la escucha, calcula cuánto consumiría de mi cuota y muéstrame la lista de precauciones.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-le-sua-mente (el README.es.md y la carpeta mente). Explícame con palabras sencillas qué hace el kit y qué no hace. No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que han pasado. Después ejecuta los ejemplos y enséñame la diferencia entre la forma habitual de pedir y la que permite a la IA adelantarse. Cada vez que te cuente algo que le pediría a la IA en el ordenador, ejecuta el medidor, dime en qué palabra podría empezar y reescribe la petición poniendo primero el programa y la acción. Si hay alguna acción de riesgo, pon también al principio la instrucción que la limita. Si te doy una lista de mis peticiones, úsala para ejecutar el predictor. Al final, pregúntame qué plan tengo y cuántos minutos al día dejaría activada la escucha, calcula cuánto consumiría de mi cuota y muéstrame la lista de precauciones.
 ```
 
 ## Cómo usarlo sin instalar y dónde descargarlo
 
-- **¿Solo quieres entender cómo funciona, sin instalar nada?** La [guía](https://inematds.github.io/le-sua-mente/guia/es/) recoge las cifras, las medidas de seguridad y cómo formular las peticiones. Fuente oficial: [anuncio de OpenAI](https://openai.com/index/meet-skydive/) (consultado el 15/12/2026).
-- **¿Dónde descargarlo?** No hay instalador. El kit es una carpeta con archivos de Python. Repositorio: **https://github.com/inematds/le-sua-mente**
-- **¿Quieres el kit completo de Skydive** (horas del plan, Skydive o código, peticiones listas para usar)? **https://inematds.github.io/skydive/guia/es/**
+- **¿Solo quieres entender cómo funciona, sin instalar nada?** La [guía](https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/es/) recoge las cifras, las medidas de seguridad y cómo formular las peticiones. Fuente oficial: [anuncio de OpenAI](https://openai.com/index/meet-skydive/) (consultado el 15/12/2026).
+- **¿Dónde descargarlo?** No hay instalador. El kit es una carpeta con archivos de Python. Repositorio: **https://github.com/linnoff88-dev/arckhe-le-sua-mente**
+- **¿Quieres el kit completo de Skydive** (horas del plan, Skydive o código, peticiones listas para usar)? **https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/es/**
 
 ## El proceso, de principio a fin (8 pasos)
 
@@ -33,7 +33,7 @@ Lee el repositorio https://github.com/inematds/le-sua-mente (el README.es.md y l
 | # | Paso | Comando / qué ocurre | Quién |
 |---|---|---|---|
 | 1 | Petición | pega la petición anterior en Claude Code o Codex y di que sí | 🧠 |
-| 2 | Descargar | `git clone https://github.com/inematds/le-sua-mente && cd le-sua-mente` | 🤖 |
+| 2 | Descargar | `git clone https://github.com/linnoff88-dev/arckhe-le-sua-mente && cd le-sua-mente` | 🤖 |
 | 3 | Pruebas | `python3 -m unittest discover -s testes -t .` → `Ran 14 tests … OK` | ⚙️ |
 | 4 | Ejemplos | `python3 -m mente exemplos` → 4 peticiones formuladas de las dos formas. La que permite a la IA adelantarse ahorra 19,2 s | ⚙️ |
 | 5 | Medir tu petición | `python3 -m mente antecipa "Abre la hoja de cálculo de ventas y haz un gráfico"` → indica en qué palabra empieza la IA y muestra el aviso de riesgo | ⚙️ |
@@ -98,4 +98,4 @@ Cuando algo falla o se corrige, la lección se añade en una línea al principio
 
 - (15/12/2026) Instrucción con y sin tilde («só rascunho» / «so rascunho»). Comparar sin tilde y aceptar las dos formas en la prueba.
 
-Licencia MIT · Gratis en [inema.club](https://inema.club)
+Licencia MIT · Gratis en [arckhe](https://arckhe)

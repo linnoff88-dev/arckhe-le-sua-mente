@@ -6,7 +6,7 @@ Kit "A IA vai ler sua mente": medidor de antecipação, previsor do próximo ped
 - Fonte dos números: anúncio "Meet Skydive", OpenAI, 14/12/2026. Nada sem fonte.
 - Não citar autor de vídeo de terceiros nem patrocinador; o kit e o guia falam só de fontes oficiais.
 - Guia: corpo em `~/projetos/output/le-sua-mente-guia/corpo.*.html` → `novo-guia.py le-sua-mente --monta|--idiomas`. Nunca editar `guia/index.html` à mão.
-- Commits: autor `inematds <inematds@gmail.com>`.
+- Commits: autor `linnoff88-dev <linnoff88-dev@gmail.com>`.
 
 ## Self-learning
 

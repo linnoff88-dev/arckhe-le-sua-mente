@@ -1,6 +1,6 @@
 # 🧠 AI will read your mind — Reads Your Mind kit
 
-[![AI will read your mind](guia/assets/banner-en.jpg)](https://inematds.github.io/le-sua-mente/guia/en/)
+[![AI will read your mind](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,21 +10,21 @@ Skydive, launched by OpenAI on 14/12/2026, is a mode in ChatGPT for Mac that see
 
 ## 📖 User guide
 
-The full guide covers what changed, the 3 parts, the safeguards, and the prompt you can paste into your AI. **https://inematds.github.io/le-sua-mente/guia/en/**
+The full guide covers what changed, the 3 parts, the safeguards, and the prompt you can paste into your AI. **https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/en/**
 
 Build it from scratch with [PLAYBOOK.md](PLAYBOOK.md).
 
 ## Prompt to paste into your AI (Claude Code or Codex)
 
 ```text
-Read README.en.md and the mente folder in the repository at https://github.com/inematds/le-sua-mente. Explain in plain language what the kit does and what it doesn't do. Wait for my approval before you install or change anything. Once I say yes, download the kit to a folder of mine, run the tests, and show me that they passed. Then run the examples and show me the difference between the usual wording and wording that lets the AI start early. Whenever I give you a request I'd make to an AI on my computer, run the timing tool, tell me the word at which it could start, and rewrite the request with the app and action up front. If the action is risky, put the safeguard up front too. If I give you a list of my requests, run the predictor on it. Finally, ask which plan I have and how many minutes a day I'd leave listening on. Calculate how much of my allowance that would use and show me the safety checklist.
+Read README.en.md and the mente folder in the repository at https://github.com/linnoff88-dev/arckhe-le-sua-mente. Explain in plain language what the kit does and what it doesn't do. Wait for my approval before you install or change anything. Once I say yes, download the kit to a folder of mine, run the tests, and show me that they passed. Then run the examples and show me the difference between the usual wording and wording that lets the AI start early. Whenever I give you a request I'd make to an AI on my computer, run the timing tool, tell me the word at which it could start, and rewrite the request with the app and action up front. If the action is risky, put the safeguard up front too. If I give you a list of my requests, run the predictor on it. Finally, ask which plan I have and how many minutes a day I'd leave listening on. Calculate how much of my allowance that would use and show me the safety checklist.
 ```
 
 ## Use it without installing and find the download
 
-- **Just want to understand how it works?** The guide covers the numbers, the safeguards, and how to phrase your requests. [User guide](https://inematds.github.io/le-sua-mente/guia/en/) · [Official OpenAI announcement](https://openai.com/index/meet-skydive/) (checked on 15/12/2026).
-- **Where can you download it?** Download or clone the repository to get the folder of Python files. **https://github.com/inematds/le-sua-mente**
-- **Want the full Skydive kit?** It covers hours by plan, when to use Skydive or code, and ready-to-use prompts. **https://inematds.github.io/skydive/guia/en/**
+- **Just want to understand how it works?** The guide covers the numbers, the safeguards, and how to phrase your requests. [User guide](https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/en/) · [Official OpenAI announcement](https://openai.com/index/meet-skydive/) (checked on 15/12/2026).
+- **Where can you download it?** Download or clone the repository to get the folder of Python files. **https://github.com/linnoff88-dev/arckhe-le-sua-mente**
+- **Want the full Skydive kit?** It covers hours by plan, when to use Skydive or code, and ready-to-use prompts. **https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/en/**
 
 ## The process, from start to finish (8 steps)
 
@@ -33,7 +33,7 @@ Read README.en.md and the mente folder in the repository at https://github.com/i
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
 | 1 | Paste the prompt | Paste the prompt above into Claude Code or Codex and say yes | 🧠 |
-| 2 | Download | `git clone https://github.com/inematds/le-sua-mente && cd le-sua-mente` | 🤖 |
+| 2 | Download | `git clone https://github.com/linnoff88-dev/arckhe-le-sua-mente && cd le-sua-mente` | 🤖 |
 | 3 | Run the tests | `python3 -m unittest discover -s testes -t .` → `Ran 14 tests … OK` | ⚙️ |
 | 4 | Run the examples | `python3 -m mente exemplos` → 4 requests phrased both ways. The wording that lets the AI start early saves 19.2 s | ⚙️ |
 | 5 | Time your request | `python3 -m mente antecipa "Open the sales spreadsheet and make a chart"` → shows the word at which the AI can start and flags any risky action | ⚙️ |
@@ -100,4 +100,4 @@ When something goes wrong or gets corrected, add a line at the top of `FALHAS.md
 
 - (15/12/2026) For the “draft only” safeguard with and without an accent (“só rascunho”/“so rascunho”), ignore accents when comparing and accept both forms in the test.
 
-MIT License · Free at [inema.club](https://inema.club)
+MIT License · Free at [arckhe](https://arckhe)

@@ -1,6 +1,6 @@
 # 🧠 A IA vai ler sua mente — kit Lê sua mente
 
-[![A IA vai ler sua mente](guia/assets/banner.jpg)](https://inematds.github.io/le-sua-mente/guia/)
+[![A IA vai ler sua mente](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,21 +10,21 @@ O Skydive, lançado pela OpenAI em 14/12/2026, é um modo do ChatGPT para Mac qu
 
 ## 📖 Guia de uso
 
-Guia completo (o que mudou, as 3 peças, os freios e o pedido para colar): **https://inematds.github.io/le-sua-mente/guia/**
+Guia completo (o que mudou, as 3 peças, os freios e o pedido para colar): **https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/**
 
 Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 
 ## Pedido para colar na sua IA (Claude Code ou Codex)
 
 ```text
-Leia o repositório https://github.com/inematds/le-sua-mente (o README e a pasta mente). Me explique em linguagem simples o que o kit faz e o que ele não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois rode os exemplos e me mostre a diferença entre o jeito comum e o jeito que antecipa. Cada vez que eu contar um pedido que eu faria à IA no computador, rode o medidor, diga em que palavra ela já poderia começar e reescreva o pedido com o programa e a ação primeiro e a trava no começo, se houver ação de risco. Se eu te der uma lista dos meus pedidos, rode o previsor nela. No fim, pergunte o meu plano e quantos minutos por dia eu deixaria a escuta ligada, faça a conta da franquia e me mostre a lista de cuidados.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-le-sua-mente (o README e a pasta mente). Me explique em linguagem simples o que o kit faz e o que ele não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois rode os exemplos e me mostre a diferença entre o jeito comum e o jeito que antecipa. Cada vez que eu contar um pedido que eu faria à IA no computador, rode o medidor, diga em que palavra ela já poderia começar e reescreva o pedido com o programa e a ação primeiro e a trava no começo, se houver ação de risco. Se eu te der uma lista dos meus pedidos, rode o previsor nela. No fim, pergunte o meu plano e quantos minutos por dia eu deixaria a escuta ligada, faça a conta da franquia e me mostre a lista de cuidados.
 ```
 
 ## Usar sem instalar e onde baixar
 
-- **Quer só entender, sem instalar?** O [guia](https://inematds.github.io/le-sua-mente/guia/) traz os números, os freios e o jeito de pedir. Fonte oficial: [anúncio da OpenAI](https://openai.com/index/meet-skydive/) (conferido em 15/12/2026).
-- **Onde baixar?** Não há instalador: o kit é uma pasta de arquivos Python. Repositório: **https://github.com/inematds/le-sua-mente**
-- **Quer o kit Skydive completo** (horas do plano, Skydive ou código, pedidos prontos)? **https://inematds.github.io/skydive/guia/**
+- **Quer só entender, sem instalar?** O [guia](https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/) traz os números, os freios e o jeito de pedir. Fonte oficial: [anúncio da OpenAI](https://openai.com/index/meet-skydive/) (conferido em 15/12/2026).
+- **Onde baixar?** Não há instalador: o kit é uma pasta de arquivos Python. Repositório: **https://github.com/linnoff88-dev/arckhe-le-sua-mente**
+- **Quer o kit Skydive completo** (horas do plano, Skydive ou código, pedidos prontos)? **https://linnoff88-dev.github.io/arckhe-le-sua-mente/guia/**
 
 ## O processo, do início ao fim (8 passos)
 
@@ -33,7 +33,7 @@ Leia o repositório https://github.com/inematds/le-sua-mente (o README e a pasta
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
 | 1 | Pedido | cola o pedido acima no Claude Code ou no Codex e diz sim | 🧠 |
-| 2 | Baixar | `git clone https://github.com/inematds/le-sua-mente && cd le-sua-mente` | 🤖 |
+| 2 | Baixar | `git clone https://github.com/linnoff88-dev/arckhe-le-sua-mente && cd le-sua-mente` | 🤖 |
 | 3 | Testes | `python3 -m unittest discover -s testes -t .` → `Ran 14 tests … OK` | ⚙️ |
 | 4 | Exemplos | `python3 -m mente exemplos` → 4 pedidos nos dois jeitos; o jeito que antecipa ganha 19,2 s | ⚙️ |
 | 5 | Medir o seu pedido | `python3 -m mente antecipa "Abre a planilha de vendas e faz um gráfico"` → em que palavra a IA começa e o alerta de risco | ⚙️ |
@@ -98,4 +98,4 @@ Quando algo der errado ou for corrigido, a lição vira uma linha no topo de `FA
 
 - (15/12/2026) Trava com e sem acento ("só rascunho"/"so rascunho"): comparar sem acento e aceitar as duas formas no teste.
 
-Licença MIT · Grátis no [inema.club](https://inema.club)
+Licença MIT · Grátis no [arckhe](https://arckhe)
